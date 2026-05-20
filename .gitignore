@@ -1,0 +1,131 @@
+# =========================================================
+# Node.js / TypeScript
+# =========================================================
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================================================
+# Environment Variables
+# =========================================================
+.env
+.env.*
+!.env.example
+
+# =========================================================
+# Playwright
+# =========================================================
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+
+# Browser session / profile data
+chrome-profile/
+user-data/
+browser-data/
+tmp-profile/
+
+# Screenshots / recordings
+screenshots/
+videos/
+recordings/
+downloads/
+
+# =========================================================
+# Desktop Automation Temporary Files
+# =========================================================
+tmp/
+temp/
+.cache/
+runtime/
+sessions/
+
+# =========================================================
+# OS Files
+# =========================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================================================
+# IDE / Editor
+# =========================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Keep shared VSCode settings if needed
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# =========================================================
+# Package Managers
+# =========================================================
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Remove above if you WANT to commit lockfiles.
+# Recommended for apps: commit ONE lockfile.
+
+# =========================================================
+# Generated Files
+# =========================================================
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# =========================================================
+# Winston Logs
+# =========================================================
+winston/
+*.log.*
+
+# =========================================================
+# Nut.js / Automation Artifacts
+# =========================================================
+*.png
+*.jpg
+*.jpeg
+
+# Uncomment if your automation generates images dynamically
+# captures/
+# assets/generated/
+
+# =========================================================
+# Optional Security-Sensitive Files
+# =========================================================
+secrets/
+credentials/
+tokens/
+cookies.json
+auth.json
+
+# =========================================================
+# MacOS Chrome Local Profile Examples
+# =========================================================
+# Example:
+# /Users/<your-name>/Library/Application Support/Google/Chrome/
+
+# =========================================================
+# Linux Chrome Local Profile Examples
+# =========================================================
+# ~/.config/google-chrome/
+
+# =========================================================
+# Windows Chrome Local Profile Examples
+# =========================================================
+# C:\Users\<your-name>\AppData\Local\Google\Chrome\User Data\
